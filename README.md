@@ -1,5 +1,7 @@
 # yahoo-prices-warehouse
 
+> **Not maintained.** This repository is no longer maintained (December 2026). The code stays available as-is for reference; issues and pull requests are not monitored.
+
 Build your own local **stock & ETF price database** from Yahoo Finance. Choose
 where the database lives, and the tool downloads OHLCV history into a fast
 [ArcticDB](https://arcticdb.io) store you can query with pandas or export to
